@@ -46,9 +46,15 @@ def supprimer(numero):
     sauvegarder(taches)
     print(f"Tâche supprimée : {tache['texte']}")
 
+def rechercher(mot):
+    taches = charger()
+    for numero, tache in enumerate(taches, start=1):
+        if mot.lower() in tache["texte"].lower():
+            print(f"{numero}. {tache['texte']}")
+
 def afficher_aide():
     print("Usage : python todo.py <commande> [arguments]")
-    print("Commandes : ajouter <texte>, lister, terminer <numéro>, supprimer <numéro>, aide")
+    print("Commandes : ajouter <texte>, lister, terminer <numéro>, supprimer <numéro>, rechercher <mot>, aide")
 
 def main():
     if len(sys.argv) < 2:
@@ -65,11 +71,11 @@ def main():
         supprimer(int(sys.argv[2]))
     elif commande == "aide":
         afficher_aide()
+    elif commande == "rechercher":
+        rechercher(sys.argv[2])        
     else:
         print(f"Commande inconnue : {commande}")
 
 if __name__ == "__main__":
     main()
-
-
 
