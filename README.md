@@ -2,6 +2,8 @@
 
 Petit gestionnaire de tâches en ligne de commande, écrit en Python.
 
+https://github.com/valentin2105/todo-app
+
 ## Utilisation
 
     python todo.py ajouter "Ma tâche"
@@ -15,3 +17,4 @@ Petit gestionnaire de tâches en ligne de commande, écrit en Python.
 
 ## Contact
 github: valentin2105
+
